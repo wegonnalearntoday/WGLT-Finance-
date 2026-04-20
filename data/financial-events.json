@@ -22,7 +22,10 @@
           "label": "Accept the $10 fee",
           "effects": {
             "checking": -10
-          }
+          },
+          "paymentRequired": true,
+          "cost": 10,
+          "costStatus": "original"
         },
         {
           "id": "call_bank",
@@ -105,7 +108,9 @@
           "effects": {
             "cash": -75
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 75,
+          "costStatus": "original"
         },
         {
           "id": "minimum",
@@ -114,7 +119,9 @@
             "cash": -35
           },
           "paymentRequired": true,
-          "delayedConsequenceId": "loan_balance_grows"
+          "delayedConsequenceId": "loan_balance_grows",
+          "cost": 35,
+          "costStatus": "original"
         },
         {
           "id": "skip",
@@ -157,7 +164,10 @@
             "checking": -25,
             "hysa": 25
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "move_savings",
@@ -166,7 +176,10 @@
             "checking": -25,
             "savings": 25
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         }
       ]
     },
@@ -192,7 +205,10 @@
             "checking": -100,
             "cd": 100
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 100,
+          "costStatus": "original"
         },
         {
           "id": "use_hysa",
@@ -235,7 +251,9 @@
           "effects": {
             "cash": -18
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 18,
+          "costStatus": "original"
         },
         {
           "id": "ignore",
@@ -309,7 +327,10 @@
             "checking": -20,
             "emergency": 20
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "fund_50",
@@ -318,7 +339,10 @@
             "checking": -50,
             "emergency": 50
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 50,
+          "costStatus": "original"
         },
         {
           "id": "skip",
@@ -349,7 +373,10 @@
             "savings": -15,
             "checking": 15
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "cut_spending",
@@ -392,7 +419,10 @@
             "checking": -25,
             "hysa": 25
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "emergency",
@@ -401,7 +431,10 @@
             "checking": -25,
             "emergency": 25
           },
-          "investmentRequired": true
+          "investmentRequired": true,
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "keep_cash",
@@ -477,7 +510,10 @@
           "label": "Cancel one and save $10",
           "effects": {
             "cash": 10
-          }
+          },
+          "paymentRequired": true,
+          "cost": 10,
+          "costStatus": "original"
         },
         {
           "id": "keep_all",
@@ -515,7 +551,9 @@
           "effects": {
             "cash": -25
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "call_for_extension",
@@ -558,7 +596,10 @@
           "label": "Spend the $20",
           "effects": {
             "cash": 20
-          }
+          },
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "save_half",
@@ -573,7 +614,10 @@
           "label": "Save all $20",
           "effects": {
             "savings": 20
-          }
+          },
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         }
       ]
     },
@@ -601,7 +645,9 @@
           "effects": {
             "cash": -120
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 120,
+          "costStatus": "original"
         },
         {
           "id": "delay_claim",

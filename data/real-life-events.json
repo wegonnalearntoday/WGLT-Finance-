@@ -30,7 +30,9 @@
           "effects": {
             "cash": -4
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 4,
+          "costStatus": "original"
         },
         {
           "id": "buy_snack",
@@ -38,7 +40,9 @@
           "effects": {
             "cash": -2
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 2,
+          "costStatus": "original"
         },
         {
           "id": "skip_lunch",
@@ -80,7 +84,9 @@
             "cash": -8,
             "social": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 8,
+          "costStatus": "original"
         },
         {
           "id": "go_small",
@@ -88,7 +94,9 @@
           "effects": {
             "cash": -4
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 4,
+          "costStatus": "original"
         },
         {
           "id": "skip",
@@ -129,7 +137,9 @@
           "effects": {
             "cash": -20
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "borrow",
@@ -177,7 +187,9 @@
             "cash": -15,
             "social": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "gift_5",
@@ -185,14 +197,18 @@
           "effects": {
             "cash": -5
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 5,
+          "costStatus": "original"
         },
         {
           "id": "make_card",
           "label": "Make a card and spend $0",
           "effects": {
             "cash": 0
-          }
+          },
+          "cost": 0,
+          "costStatus": "smart_default"
         }
       ]
     },
@@ -222,7 +238,9 @@
           "effects": {
             "cash": -12
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 12,
+          "costStatus": "original"
         },
         {
           "id": "ask_help",
@@ -273,7 +291,9 @@
           "effects": {
             "cash": -25
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "rideshare",
@@ -281,7 +301,9 @@
           "effects": {
             "cash": -12
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 12,
+          "costStatus": "original"
         },
         {
           "id": "ask_ride",
@@ -319,7 +341,9 @@
           "effects": {
             "cash": -85
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 85,
+          "costStatus": "original"
         },
         {
           "id": "cheap_case",
@@ -327,7 +351,9 @@
           "effects": {
             "cash": -15
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "wait",
@@ -371,7 +397,9 @@
           "effects": {
             "cash": -250
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 250,
+          "costStatus": "original"
         },
         {
           "id": "borrow_car",
@@ -423,7 +451,9 @@
             "cash": -40
           },
           "paymentRequired": true,
-          "delayedConsequenceId": "roommate_pays_back"
+          "delayedConsequenceId": "roommate_pays_back",
+          "cost": 40,
+          "costStatus": "original"
         },
         {
           "id": "partial_cover",
@@ -432,7 +462,9 @@
             "cash": -20,
             "stress": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "refuse",
@@ -471,7 +503,9 @@
           "effects": {
             "cash": -8
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 8,
+          "costStatus": "original"
         },
         {
           "id": "wait_week",
@@ -486,7 +520,9 @@
           "effects": {
             "cash": -4
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 4,
+          "costStatus": "original"
         }
       ]
     },
@@ -517,7 +553,9 @@
           "effects": {
             "cash": -90
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 90,
+          "costStatus": "original"
         },
         {
           "id": "rent",
@@ -525,7 +563,9 @@
           "effects": {
             "cash": -35
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 35,
+          "costStatus": "original"
         },
         {
           "id": "borrow_library",
@@ -567,7 +607,9 @@
           "effects": {
             "cash": -30
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 30,
+          "costStatus": "original"
         },
         {
           "id": "borrow_piece",
@@ -582,7 +624,9 @@
           "effects": {
             "cash": -12
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 12,
+          "costStatus": "original"
         }
       ]
     },
@@ -611,7 +655,9 @@
           "effects": {
             "cash": -35
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 35,
+          "costStatus": "original"
         },
         {
           "id": "reschedule",
@@ -626,7 +672,10 @@
           "label": "Use saved medical money",
           "effects": {
             "savings": -35
-          }
+          },
+          "paymentRequired": true,
+          "cost": 35,
+          "costStatus": "original"
         }
       ]
     },
@@ -657,7 +706,9 @@
           "effects": {
             "cash": -60
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 60,
+          "costStatus": "original"
         },
         {
           "id": "ask_family",
@@ -704,7 +755,9 @@
           "effects": {
             "cash": -55
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 55,
+          "costStatus": "original"
         },
         {
           "id": "thrift",
@@ -712,7 +765,9 @@
           "effects": {
             "cash": -18
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 18,
+          "costStatus": "original"
         },
         {
           "id": "borrow",
@@ -752,7 +807,9 @@
           "effects": {
             "cash": -30
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 30,
+          "costStatus": "original"
         },
         {
           "id": "buy_small",
@@ -760,7 +817,9 @@
           "effects": {
             "cash": -15
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "delay",
@@ -802,7 +861,9 @@
           "effects": {
             "cash": -25
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "appeal",
@@ -847,7 +908,9 @@
             "cash": -100,
             "social": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 100,
+          "costStatus": "original"
         },
         {
           "id": "travel_budget",
@@ -855,7 +918,9 @@
           "effects": {
             "cash": -45
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 45,
+          "costStatus": "original"
         },
         {
           "id": "stay_local",
@@ -895,7 +960,9 @@
           "effects": {
             "cash": -75
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 75,
+          "costStatus": "original"
         },
         {
           "id": "save_and_delay",
@@ -944,7 +1011,9 @@
           "effects": {
             "cash": -40
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 40,
+          "costStatus": "original"
         },
         {
           "id": "borrow_boxes",
@@ -952,7 +1021,9 @@
           "effects": {
             "cash": -10
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 10,
+          "costStatus": "original"
         },
         {
           "id": "wait_move",
@@ -995,7 +1066,9 @@
           "effects": {
             "cash": -20
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "use_hotspot",
@@ -1042,7 +1115,9 @@
           "effects": {
             "cash": -18
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 18,
+          "costStatus": "original"
         },
         {
           "id": "public_transit",
@@ -1050,7 +1125,9 @@
           "effects": {
             "cash": -4
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 4,
+          "costStatus": "original"
         },
         {
           "id": "friend_dropoff",
@@ -1088,7 +1165,9 @@
           "effects": {
             "cash": -15
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "temporary_pass",
@@ -1134,7 +1213,9 @@
           "effects": {
             "cash": -65
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 65,
+          "costStatus": "original"
         },
         {
           "id": "diy_small",
@@ -1142,7 +1223,9 @@
           "effects": {
             "cash": -15
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "wait_repair",
@@ -1182,7 +1265,9 @@
             "cash": -20,
             "social": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 20,
+          "costStatus": "original"
         },
         {
           "id": "help_time",
@@ -1229,7 +1314,9 @@
           "effects": {
             "cash": -12
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 12,
+          "costStatus": "original"
         },
         {
           "id": "eat_out",
@@ -1238,7 +1325,9 @@
             "cash": -25
           },
           "paymentRequired": true,
-          "delayedConsequenceId": "budget_pressure"
+          "delayedConsequenceId": "budget_pressure",
+          "cost": 25,
+          "costStatus": "original"
         },
         {
           "id": "use_pantry",
@@ -1276,7 +1365,9 @@
           "effects": {
             "cash": -10
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 10,
+          "costStatus": "original"
         },
         {
           "id": "split_cost",
@@ -1284,7 +1375,9 @@
           "effects": {
             "cash": -5
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 5,
+          "costStatus": "original"
         },
         {
           "id": "use_free_materials",
@@ -1323,7 +1416,9 @@
             "cash": -50,
             "social": 1
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 50,
+          "costStatus": "original"
         },
         {
           "id": "budget_15",
@@ -1331,7 +1426,9 @@
           "effects": {
             "cash": -15
           },
-          "paymentRequired": true
+          "paymentRequired": true,
+          "cost": 15,
+          "costStatus": "original"
         },
         {
           "id": "celebrate_free",
